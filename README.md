@@ -32,8 +32,8 @@ I’m always excited to collaborate on:
 - 🧬 **Data-Driven Biological Discovery**
 - 📈 **Reproducible Research & Open Science**
 
-📬 **Reach out:** rasnam@gmail.com  
-🌐 **Website:** https://rasnamaurya.com  
+📬 **Reach out:** rsnamaurya@gmail.com  
+🌐 **Website:** coming soon!  
 
 ---
 

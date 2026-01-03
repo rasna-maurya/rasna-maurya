@@ -65,7 +65,6 @@ I’m always excited to collaborate on:
 
 ### 🖥️ Tools & OS
 - Linux | Git | VS Code  
-- High-Performance Computing (HPC)
 
 ---
 
